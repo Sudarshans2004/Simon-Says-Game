@@ -1,0 +1,59 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+h1, h2 {
+    font-size: 2rem;
+    color: #333;
+}
+
+.btn-container {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    grid-template-rows: repeat(2, 200px);
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    font-size: 2rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+}
+
+#btn-1 {
+    background-color: pink;
+}
+#btn-2 {
+    background-color: aqua;
+}
+#btn-3 {
+    background-color: rgb(143, 170, 236);
+}
+#btn-4 {
+    background-color: rgb(203, 48, 206);
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.flash {
+    opacity: 0.5;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.userflash {
+    background-color: green !important;
+}
